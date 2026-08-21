@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Student Archive & Resource Hub</title>
+  <!-- Google Fonts: Playfair Display & Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-badge">Established 2026</div>
+    <h1>📜 The Academic Archive</h1>
+    <p>A curated repository of course notes, classical texts, and study materials.</p>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search the archives by title or discipline...">
+    </div>
+  </header>
+
+  <main>
+    <div class="filter-buttons">
+        <button class="btn active" onclick="filterResources('all')">All Manuscripts</button>
+        <button class="btn" onclick="filterResources('Notes')">Lecture Notes</button>
+        <button class="btn" onclick="filterResources('Exams')">Past Papers</button>
+        <button class="btn" onclick="filterResources('Labs')">Lab Manuals</button>
+        <button class="btn" onclick="filterResources('Guides')">Reference Guides</button>
+      </div>
+
+    <div id="resourceGrid" class="resource-grid">
+      <!-- Vintage resource cards load here via JS -->
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
